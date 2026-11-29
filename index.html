@@ -63,6 +63,28 @@ h2.chap{font-size:clamp(40px,7vw,64px);color:var(--red)}
 #mus .lb b{font-family:var(--f-title);font-weight:400;font-size:16px}
 #mus .lb i{color:var(--dim);font-size:13px}
 #mus input{width:70px;accent-color:#9b2a1c}
+
+#tocb{position:fixed;left:max(14px,env(safe-area-inset-left,0px));bottom:max(14px,env(safe-area-inset-bottom,0px));z-index:9;display:flex;align-items:center;gap:10px;
+  background:var(--page);color:var(--ink);border:2px solid var(--ink);box-shadow:0 0 0 3px var(--page),0 0 0 4px var(--ink),0 10px 30px rgba(0,0,0,.5);padding:8px 14px 8px 10px;font-family:var(--f-body);font-size:15px;cursor:pointer}
+#tocb .ic{font-size:22px;color:var(--red);width:24px;text-align:center}
+#tocb .lb{display:flex;flex-direction:column;line-height:1.2;text-align:left}
+#tocb .lb b{font-family:var(--f-title);font-weight:400;font-size:16px}
+#tocb .lb i{color:var(--dim);font-size:13px}
+#tocp{position:fixed;inset:0;z-index:20;background:rgba(20,14,8,.6);display:flex;align-items:flex-end;justify-content:flex-start;padding:max(14px,env(safe-area-inset-left,0px))}
+#tocp[hidden]{display:none}
+#tocp .tp{background:var(--page);color:var(--ink);border:2px solid var(--ink);box-shadow:0 0 0 4px var(--page),0 0 0 5px var(--ink),0 20px 50px rgba(0,0,0,.6);
+  width:min(380px,100%);max-height:min(80vh,640px);display:flex;flex-direction:column;margin-bottom:64px}
+#tocp .hd{display:flex;align-items:center;justify-content:space-between;padding:12px 16px;border-bottom:1px solid var(--ink)}
+#tocp .hd b{font-family:var(--f-title);font-weight:400;font-size:24px;color:var(--red)}
+#tocp .hd button{background:none;border:0;font-size:20px;cursor:pointer;color:var(--ink);padding:4px 8px}
+#tocp ol{list-style:none;margin:0;padding:6px 0;overflow-y:auto}
+#tocp li a{display:flex;gap:12px;align-items:baseline;padding:9px 16px;color:var(--ink);text-decoration:none;font-size:18px}
+#tocp li a:hover{background:rgba(155,42,28,.08)}
+#tocp li a.cur{background:rgba(155,42,28,.14)}
+#tocp li a.cur .t{font-weight:700}
+#tocp .n{font-family:var(--f-title);color:var(--red);min-width:2.6em}
+#tocp .top{display:block;padding:10px 16px;border-top:1px solid var(--ink);color:var(--red);font-size:16px}
+@media (max-width:600px){#tocb .lb i{display:none}#tocb{padding:6px 12px 6px 8px;top:max(10px,env(safe-area-inset-top,0px));bottom:auto}#tocp{align-items:flex-start}#tocp .tp{margin:56px 0 0}}
 </style>
 </head><body>
 
@@ -105,6 +127,10 @@ h2.chap{font-size:clamp(40px,7vw,64px);color:var(--red)}
     <li><span class="n">IV</span><span class="t"><a href="#glava-4" style="color:inherit">Первое задание</a></span><span class="p">читать →</span></li>
     <li><span class="n">V</span><span class="t"><a href="#glava-5" style="color:inherit">Орк</a></span><span class="p">читать →</span></li>
     <li><span class="n">VI</span><span class="t"><a href="#glava-6" style="color:inherit">Белое пятно</a></span><span class="p">читать →</span></li>
+    <li><span class="n">VII</span><span class="t"><a href="#glava-7" style="color:inherit">Последний бутерброд</a></span><span class="p">читать →</span></li>
+    <li><span class="n">VIII</span><span class="t"><a href="#glava-8" style="color:inherit">Деревня на ветках</a></span><span class="p">читать →</span></li>
+    <li><span class="n">IX</span><span class="t"><a href="#glava-9" style="color:inherit">Старое имя</a></span><span class="p">читать →</span></li>
+    <li><span class="n">X</span><span class="t"><a href="#glava-10" style="color:inherit">Провал</a></span><span class="p">читать →</span></li>
   </ol>
   <p class="note">♪ у каждой главы своя музыка — кнопка внизу справа</p>
 </section>
@@ -139,7 +165,7 @@ h2.chap{font-size:clamp(40px,7vw,64px);color:var(--red)}
 <section class="page" id="glava-1" data-mood="forest" aria-label="глава первая">
   <div class="frame"><p class="small">глава первая</p><h2 class="chap">Где мы?</h2><div class="orn" aria-hidden="true">✦ ✦ ✦</div></div>
 </section>
-<section class="page" data-mood="forest" aria-label="Иллюстрация"><figure class="plate"><img src="img/ch01.jpg" alt="Четверо на заснеженном перевале смотрят на огромную гору с дымом над вершиной"><figcaption>«Гора как гора. Большая. Дымит. Ничего особенного»</figcaption></figure></section>
+<section class="page" data-mood="forest" aria-label="Иллюстрация"><figure class="plate"><img src="img/ch01.jpg" alt="Четверо на заснеженном перевале смотрят на огромную гору с дымом над вершиной" width="1536" height="1024"><figcaption>«Гора как гора. Большая. Дымит. Ничего особенного»</figcaption></figure></section>
 <section class="page pre" data-mood="forest" data-label="Снежный лес" aria-label="Снежный лес">
 <p class="first">Дамбалдур Трампампур проснулся оттого, что ему в бороду падал снег.</p>
 <p>Так нельзя, и любой гном вам это скажет. Борода дана гному для красоты, для важности и чтобы хранить в ней мелкий инструмент. А снег в бороде тает, бежит за воротник и портит всё сразу: и красоту, и важность, и инструмент.</p>
@@ -420,7 +446,7 @@ h2.chap{font-size:clamp(40px,7vw,64px);color:var(--red)}
 <section class="page" id="glava-2" data-mood="night" aria-label="глава вторая">
   <div class="frame"><p class="small">глава вторая</p><h2 class="chap">Гусь и корона</h2><div class="orn" aria-hidden="true">✦ ✦ ✦</div></div>
 </section>
-<section class="page" data-mood="night" aria-label="Иллюстрация"><figure class="plate"><img src="img/ch02.jpg" alt="Гном застрял головой в потолке таверны, торчат только ноги; друзья и гости смотрят вверх"><figcaption>«Снимите меня. Немедленно. Я проверял вашу балку»</figcaption></figure></section>
+<section class="page" data-mood="night" aria-label="Иллюстрация"><figure class="plate"><img src="img/ch02.jpg" alt="Гном застрял головой в потолке таверны, торчат только ноги; друзья и гости смотрят вверх" width="1536" height="1024"><figcaption>«Снимите меня. Немедленно. Я проверял вашу балку»</figcaption></figure></section>
 <section class="page pre" data-mood="night" data-label="Голодная дорога" aria-label="Голодная дорога">
 <p class="first">Внизу снега почти не было, зато был голод.</p>
 <p>Снежные горы остались позади, и дорога шла по бурому прошлогоднему лесу, где из-под мокрых листьев торчали камни, а в канавах ещё лежали серые дырявые сугробы. Где-то стучал дятел, и это был единственный звук в лесу, который не напоминал гному про еду, потому что даже ручей в овраге булькал, как суп в котелке.</p>
@@ -642,7 +668,7 @@ h2.chap{font-size:clamp(40px,7vw,64px);color:var(--red)}
 <section class="page" id="glava-3" data-mood="city" aria-label="глава третья">
   <div class="frame"><p class="small">глава третья</p><h2 class="chap">Экзамен для новичков</h2><div class="orn" aria-hidden="true">✦ ✦ ✦</div></div>
 </section>
-<section class="page" data-mood="city" aria-label="Иллюстрация"><figure class="plate"><img src="img/ch03.jpg" alt="Гном с поднятым кулаком стоит перед пустой дверной рамой во дворе гильдии, дверь улетает за крыши"><figcaption>«Открыл», — сказал Дамбалдур</figcaption></figure></section>
+<section class="page" data-mood="city" aria-label="Иллюстрация"><figure class="plate"><img src="img/ch03.jpg" alt="Гном с поднятым кулаком стоит перед пустой дверной рамой во дворе гильдии, дверь улетает за крыши" width="1536" height="1024"><figcaption>«Открыл», — сказал Дамбалдур</figcaption></figure></section>
 <section class="page pre" data-mood="city" data-label="Гильдия" aria-label="Гильдия">
 <p class="first">Бежать по чужому городу трудно, а бежать по нему на пустой живот ещё труднее. Но хуже всех приходится тому, у кого ноги короче, чем у друзей, а борода длиннее, потому что борода на бегу всё время норовит залезть в рот.</p>
 <p>— Не отставай! — крикнула Элира через плечо.</p>
@@ -894,7 +920,7 @@ h2.chap{font-size:clamp(40px,7vw,64px);color:var(--red)}
 <section class="page" id="glava-4" data-mood="city" aria-label="глава четвёртая">
   <div class="frame"><p class="small">глава четвёртая</p><h2 class="chap">Первое задание</h2><div class="orn" aria-hidden="true">✦ ✦ ✦</div></div>
 </section>
-<section class="page" data-mood="city" aria-label="Иллюстрация"><figure class="plate"><img src="img/ch04.jpg" alt="Над весенним льдом высоко в небе летит лёгкий гном; на берегу Римуру тянет к нему тёмную от чернил руку, Теона прижимает к груди лук Элиры, на крыше сарая сидит чайка"><figcaption>«Гномы не летают! Я жалобу напишу!»</figcaption></figure></section>
+<section class="page" data-mood="city" aria-label="Иллюстрация"><figure class="plate"><img src="img/ch04.jpg" alt="Над весенним льдом высоко в небе летит лёгкий гном; на берегу Римуру тянет к нему тёмную от чернил руку, Теона прижимает к груди лук Элиры, на крыше сарая сидит чайка" width="1536" height="1024"><figcaption>«Гномы не летают! Я жалобу напишу!»</figcaption></figure></section>
 <section class="page pre" data-mood="city" data-label="Первое задание" aria-label="Первое задание">
 <p class="first">Утром в гильдии пахло воском, старой бумагой и гороховой кашей. Каша булькала на кухне в медном котле, большом и пузатом, и булькала громко, будто тоже хотела записаться в гильдию. Солнце лезло в мутные окна и ложилось на пол жёлтыми квадратами, а в каждом квадрате плясала пыль.</p>
 <p>У стены висела доска с заданиями, тёмная и вся в дырочках от старых гвоздей, и у каждого листка на ней внизу был нарисован лапоть, башмак или сапог.</p>
@@ -1111,7 +1137,7 @@ h2.chap{font-size:clamp(40px,7vw,64px);color:var(--red)}
 <section class="page" id="glava-5" data-mood="mountain" aria-label="глава пятая">
   <div class="frame"><p class="small">глава пятая</p><h2 class="chap">Орк</h2><div class="orn" aria-hidden="true">✦ ✦ ✦</div></div>
 </section>
-<section class="page" data-mood="mountain" aria-label="Иллюстрация"><figure class="plate"><img src="img/ch05.jpg" alt="Огромный орк кричит заклинание над книгой, из тучи на волков льётся суп; волки лижут его, гном весь в саже, Теона закрывает вожака"><figcaption>«Бурумбах!» — сказал Гэгрин</figcaption></figure></section>
+<section class="page" data-mood="mountain" aria-label="Иллюстрация"><figure class="plate"><img src="img/ch05.jpg" alt="Огромный орк кричит заклинание над книгой, из тучи на волков льётся суп; волки лижут его, гном весь в саже, Теона закрывает вожака" width="1536" height="1024"><figcaption>«Бурумбах!» — сказал Гэгрин</figcaption></figure></section>
 <section class="page pre" data-mood="mountain" data-label="Кузня" aria-label="Кузня">
 <p class="first">Гном проснулся раньше всех, а вернее сказать, он толком и не ложился. Ночью он слез с крыши, сел на порог холодной кузни и так и просидел там до утра, подперев бороду кулаками. А когда небо над крышами Ратвальда посерело, гном встал, отряхнул бороду и сказал горну:</p>
 <p>— Ну, давай знакомиться.</p>
@@ -1161,6 +1187,9 @@ h2.chap{font-size:clamp(40px,7vw,64px);color:var(--red)}
 <p>Гном открыл рот, посмотрел на воду, которая плескалась уже у его сапог, и рот закрыл: спорить с правилом одиннадцатым посреди реки он не решился.</p>
 <p>Так и поплыли: гном грёб, Теона черпала, а Римуру сидел на носу и не шевелился, только смотрел на дымок костра на том берегу. Лодка ползла между льдинами медленно, как жук по тарелке, и вода журчала через край.</p>
 <p>Элира сидела очень прямо и держалась за борт обеими руками, так что пальцы побелели, а губы у неё сжались в ниточку: вчера она уже побывала в этой реке, под самым льдом.</p>
+</section>
+<section class="page" data-mood="forest" aria-label="Иллюстрация"><figure class="plate"><img src="img/ch05_boat.jpg" alt="Узкая лодка ушла в воду по самый край; гном гребёт, Теона вычерпывает воду его шлемом, Элира вцепилась в борт" width="1536" height="1024" loading="lazy"><figcaption>«Это шлем! Он для головы и для чести!»</figcaption></figure></section>
+<section class="page pre" data-mood="forest" data-label="Тот берег" aria-label="Тот берег">
 <p>Гном редко видел, чтобы Элира чего-нибудь боялась, и ему это ужасно не понравилось, гораздо больше, чем шлем в чужих руках. Он стал грести медленно и ровно и обходил льдины далеко стороной, а весло у него больше не плескало и входило в воду без звука.</p>
 <p>— Ты чего так гребёшь? — спросила Элира. — Как бабушка.</p>
 <p>Гном ничего не ответил и грёб так же медленно. Элира тоже больше ничего не сказала, но руки с борта убрала только на том берегу.</p>
@@ -1510,6 +1539,9 @@ h2.chap{font-size:clamp(40px,7vw,64px);color:var(--red)}
 <p>Тролль лёг.</p>
 <p>Гном добежал по стене, ухватил тролля за огромную пятку обеими руками и дёрнул со всей гномьей силы. Тролль слетел со стены, а гном пятку не отпустил и слетел вместе с ним.</p>
 <p>Тролль вскочил и побежал, а гном висел у него на пятке и подскакивал на каждом шагу, как ведро на телеге.</p>
+</section>
+<section class="page" data-mood="fight" aria-label="Иллюстрация"><figure class="plate"><img src="img/ch06_troll.jpg" alt="Огромный белый тролль убегает вниз по склону, гном висит у него на пятке; горит копна, друзья смотрят со стены заставы" width="1536" height="1024" loading="lazy"><figcaption>Гном висел у него на пятке и подскакивал на каждом шагу, как ведро на телеге</figcaption></figure></section>
+<section class="page pre" data-mood="fight" data-label="Тролли" aria-label="Тролли">
 <p>— Стой! — кричал гном. — Я ещё не закончил!</p>
 <p>Римуру смотрел на это со стены, белый, на одном колене, и уголок рта у него дрогнул.</p>
 <p>Через десяток шагов гном отцепился и покатился по склону прямо к воротам. Теона приоткрыла створку, и гном вкатился во двор и сел.</p>
@@ -1558,6 +1590,9 @@ h2.chap{font-size:clamp(40px,7vw,64px);color:var(--red)}
 <p>А в горе застучало быстро и громко, сбиваясь, будто тот, кто стучал, вскочил с места: тук-тук-тук-тук-тук!</p>
 <p>Гном прижал к знаку ладонь, и ладонь у него дрожала.</p>
 <p>— Так стучим только мы с Ревой, — сказал он.</p>
+</section>
+<section class="page" data-mood="night" aria-label="Иллюстрация"><figure class="plate"><img src="img/ch06_knock.jpg" alt="Ночь, гном прижал ладонь к знаку на скале и занёс молот; друзья слушают" width="1536" height="1024" loading="lazy"><figcaption>«Так стучим только мы с Ревой»</figcaption></figure></section>
+<section class="page pre" data-mood="night" data-label="Стук в горе" aria-label="Стук в горе">
 <p>Теона выпрыгнула из одеяла.</p>
 <p>— Рева здесь?!</p>
 <p>Элира нашла в волосах медную бусину, бусину Ревы, и сжала её в кулаке.</p>
@@ -1589,6 +1624,9 @@ h2.chap{font-size:clamp(40px,7vw,64px);color:var(--red)}
 <p>— Ммф! — сказал гном.</p>
 <p>— Он говорит «да», — вежливо перевела Теона. — И, кажется, ещё «скорее».</p>
 <p>Гэгрин взял гнома одной рукой за пояс и потянул осторожно, будто морковку из грядки. Гном вылетел из скалы с громким «чпок» и сел на землю, а окошко у него перед глазами сжалось в точку и пропало, и на камне не осталось даже царапины. Нос у гнома был красный и обиженный, но целый.</p>
+</section>
+<section class="page" data-mood="mountain" aria-label="Иллюстрация"><figure class="plate"><img src="img/ch07_nose.jpg" alt="Гном застрял носом в круглом окошке в скале, Гэгрин тянет его за пояс" width="1536" height="1024" loading="lazy"><figcaption>Будто морковку из грядки</figcaption></figure></section>
+<section class="page pre" data-mood="mountain" data-label="Утро у скалы" aria-label="Утро у скалы">
 <p>— Хорошее окно, — сказал гном и потёр нос. — Тесное только. И стучат не тут. Стучат выше.</p>
 <p>Последним поднялся Римуру, в рукавицах бабушки Груни, и встал перед знаком. Он смотрел на него долго и внимательно, как смотрят на почерк, который где-то уже видели.</p>
 <p>— Это не дверь, — сказал Римуру. — Это письмо.</p>
@@ -1730,6 +1768,9 @@ h2.chap{font-size:clamp(40px,7vw,64px);color:var(--red)}
 <p>— Эльфы у гномов не просят, — сказал он.</p>
 <p>Гном взял бутерброд, сунул его эльфу в руки и загнул на нём тонкие эльфийские пальцы, один за другим, чтобы не выронил.</p>
 <p>— А гномы эльфам не дают, — сказал он. — Значит, я не давал, а ты не просил. Ешь, пока мы оба не смотрим.</p>
+</section>
+<section class="page" data-mood="night" aria-label="Иллюстрация"><figure class="plate"><img src="img/ch07_sandwich.jpg" alt="Ночь у костра: гном протягивает бутерброд тощему эльфу в пепле, друзья спят, Элира смотрит с ветки" width="1536" height="1024" loading="lazy"><figcaption>«Я не давал, а ты не просил»</figcaption></figure></section>
+<section class="page pre" data-mood="night" data-label="Последний бутерброд" aria-label="Последний бутерброд">
 <p>И отвернулся. Сел к эльфу спиной, лицом в тёмный сад, положил топор на колени и стал глядеть в темноту так старательно, словно там показывали что-то очень интересное.</p>
 <p>Костёр вздохнул и опустился. Рукавица остыла. Гном этого не заметил.</p>
 <p>За спиной зашуршал платок, а следом стало слышно, как кто-то ест, быстро и очень тихо, как едят, когда боятся, что сейчас отнимут. Гном не оборачивался.</p>
@@ -1784,6 +1825,9 @@ h2.chap{font-size:clamp(40px,7vw,64px);color:var(--red)}
 <p>Он подумал и честно добавил:</p>
 <p>— Ну, сломаю. Но жалко будет.</p>
 <p>И он подёргал прутья, совсем легонько, для проверки, но клетка заходила ходуном, и двое эльфов на ветке присели и схватились за шест.</p>
+</section>
+<section class="page" data-mood="forest" aria-label="Иллюстрация"><figure class="plate"><img src="img/ch08_cage.jpg" alt="Гном в клетке из живых веток над пустотой укрепляет прутья; эльфы держат клетку шестом" width="1536" height="1024" loading="lazy"><figcaption>«Арестованный укрепляет клетку»</figcaption></figure></section>
+<section class="page pre" data-mood="forest" data-label="Вежливая клетка" aria-label="Вежливая клетка">
 <p>— Благодарим вас, — сказал Тис, когда клетка успокоилась.</p>
 <p>Тут по мосту к ветке подошли свои.</p>
 <p>Впереди шёл Римуру, правую руку он держал в рукаве, и ни один эльф не заговорил с ним первым. За ним шла Теона с моргенштерном на плече. Эльфы кланялись ей ниже, чем всем остальным. Одна седая эльфийка даже назвала её госпожой, и Теона обернулась посмотреть, какую госпожу тут встречают, но сзади никого не было, кроме Гэгрина с котелком на спине.</p>
@@ -1940,6 +1984,9 @@ h2.chap{font-size:clamp(40px,7vw,64px);color:var(--red)}
 <p>— Бурумбах! — сказал Гэгрин.</p>
 <p>Небо над деревней было чистое, в первых звёздах, без единого облачка, если не считать тучки у Гэгрина над плечом, и из этого чистого неба посыпались ложки.</p>
 <p>Ложки были деревянные и гладкие, и было их несколько сотен. Они стучали по крышам, по мостам и по доскам помоста, щёлкали по стёклам фонарей и скакали, а эльфы прикрывали головы руками. Дети ловили ложки на лету, в подолы и в шапки, и скоро у каждого в деревне было по ложке, а у некоторых по три. Одна ложка тихо упала старейшине Ильме на колени, и Ильма взяла её и долго вертела в пальцах, а Римуру поймал свою, не поднимая головы. По клетке ложки барабанили, как град, и отскакивали, и впервые за весь день гном был своей клеткой доволен.</p>
+</section>
+<section class="page" data-mood="night" aria-label="Иллюстрация"><figure class="plate"><img src="img/ch08_spoons.jpg" alt="С ночного неба сыплются деревянные ложки, эльфийские дети ловят их, гном в клетке доволен, тучка льёт суп в котёл" width="1536" height="1024" loading="lazy"><figcaption>Впервые за весь день гном был своей клеткой доволен</figcaption></figure></section>
+<section class="page pre" data-mood="night" data-label="Суп с неба" aria-label="Суп с неба">
 <p>— Ложки, — сказал Гэгрин и оглядел одну. — Хорошие. Есть чем.</p>
 <p>— Есть чем, — сказала Элира со своей ветки. — Есть нечего.</p>
 <p>Но тучка обиделась. Всё это время она висела у Гэгрина над плечом и ждала, что попросят её, а Гэгрин взял и попросил небо. Тучка отвернулась от него, уплыла к середине деревни и там начала расти, пока не стала больше помоста. Тяжёлая и сердитая, она пролилась.</p>
@@ -2048,6 +2095,9 @@ h2.chap{font-size:clamp(40px,7vw,64px);color:var(--red)}
 <p>Больше он ничего не сказал, только встал и отошёл туда, откуда было видно и гнома у стенки, и белое дерево.</p>
 <p>Элира тем временем подошла к тихоцвету одна, и все остальные отступили. Она положила ладонь на белую кору и постояла так, и рука её сама, медленно, пошла по стволу вверх. На высоте её плеча, под развилкой, кора вздулась старым бугром, и пальцы Элиры нашли в нём щель, а за щелью дупло, маленькое и круглое, снаружи совсем незаметное.</p>
 <p>Из дупла она достала браслет.</p>
+</section>
+<section class="page" data-mood="forest" aria-label="Иллюстрация"><figure class="plate"><img src="img/ch09_tree.jpg" alt="Элира у белого цветущего дерева держит детский браслет, рядом старая Ильма, друзья поодаль" width="1536" height="1024" loading="lazy"><figcaption>Дерево Ели</figcaption></figure></section>
+<section class="page pre" data-mood="forest" data-label="Её дерево" aria-label="Её дерево">
 <p>Браслет был детский, на тонком шнурке, такой маленький, что не налез бы Элире и на два пальца. На шнурке сидели бусины, деревянные и стеклянные, когда-то разноцветные, а теперь выцветшие от времени. Одна бусина была медная.</p>
 <p>Гном подошёл ближе, потому что медь есть медь, и к ней гнома тянет, даже если он обижен. Бусина была кованая, гномья: такие куют молодые гномы, когда только учатся держать молоток. Бок у неё был сплющен, дырку просверлили не посередине, и вся она была чуть кривая.</p>
 <p>Гном протянул к бусине палец, как тянулся ко всему кривому на свете, подержал его в воздухе и убрал.</p>
@@ -2093,6 +2143,9 @@ h2.chap{font-size:clamp(40px,7vw,64px);color:var(--red)}
 <p>Край, на котором он стоял, поехал вниз. Сначала медленно, чуть-чуть, так что гном только переступил с ноги на ногу. А затем стенка за его спиной накренилась и рухнула, камни из неё посыпались вниз, в пустоту под террасой, и земля ушла у гнома из-под сапог. Он взмахнул руками, молот блеснул у него над головой, и Дамбалдур Трампампур упал спиной вперёд, в горячую темноту.</p>
 <p>Что было наверху дальше, гном почти не видел. А было вот что.</p>
 <p>Элира прыгнула за ним сразу, с разбегу, с детским браслетом в кулаке.</p>
+</section>
+<section class="page" data-mood="fight" aria-label="Иллюстрация"><figure class="plate"><img src="img/ch09_fall.jpg" alt="Гном падает в трещину, Элира прыгает за ним с браслетом в кулаке, друзья на краю" width="1536" height="1024" loading="lazy"><figcaption>Элира прыгнула за ним сразу, с разбегу</figcaption></figure></section>
+<section class="page pre" data-mood="fight" data-label="Провал" aria-label="Провал">
 <p>— Вместе, — сказал Римуру и шагнул с края спокойно, словно там была ступенька.</p>
 <p>— Правило шестое: своих не отпускают! — крикнула Теона и прыгнула следом, прижимая к себе моргенштерн.</p>
 <p>Моргенштерн был тяжёлый, и вниз он полетел быстрее всех и потащил Теону за собой. Она обогнала Римуру, обогнала Элиру, и её фиолетовые волосы первыми пропали в темноте.</p>
@@ -2189,6 +2242,9 @@ h2.chap{font-size:clamp(40px,7vw,64px);color:var(--red)}
 <p>— Там стена, — сказала Элира всем.</p>
 <p>— Значит, за стеной, — сказал гном всем.</p>
 <p>Борода не стала ждать и потянула, сперва легонько, как ребёнок тянет за рукав, а там всё сильнее и сильнее. Гном поехал по берегу на каблуках, оставляя в песке две глубокие канавки. Он упирался и кричал бороде «Стой!» и «Я кому сказал!», но борода гнома не слушалась. Она тащила его к стене, как пёс тащит хозяина к луже, пока не прижала его носом к зелёным кристаллам.</p>
+</section>
+<section class="page" data-mood="mountain" aria-label="Иллюстрация"><figure class="plate"><img src="img/ch10_beard.jpg" alt="Борода гнома вытянулась, как кочерга, и тащит его на каблуках к стене из зелёных кристаллов" width="1536" height="1024" loading="lazy"><figcaption>«Это не я. Это она»</figcaption></figure></section>
+<section class="page pre" data-mood="mountain" data-label="Кристаллы" aria-label="Кристаллы">
 <p>— Римуру! — сказал гном в стену сплющенным голосом. — Сделай меня лёгким! Она меня в стену тянет!</p>
 <p>— Лёгкий ты полетишь в стену быстрее, — сказал Римуру.</p>
 <p>Он сидел на камне у воды, и правая рука у него была спрятана в рукав до самых кончиков пальцев. Теона сидела рядом, ближе, чем садилась обычно, и всё поглядывала на этот рукав, как поглядывают на дверь, за которой кто-то болеет.</p>
@@ -2229,6 +2285,9 @@ h2.chap{font-size:clamp(40px,7vw,64px);color:var(--red)}
 <p>Говорил он громко и без остановки, и мысли просто некуда было вставить ни словечка. Она постояла, как гость в дверях кузни, где все заняты делом, и ушла ни с чем.</p>
 <p>Элира побежала. На бегу она один раз сбилась с шага, словно её окликнули сзади. Но под ногами у неё сыпались камни, сверху падали осколки, и Элира только прибавила ходу.</p>
 <p>Потолок над гномом хрустнул ещё раз. Большой острый кристалл оторвался от него повыше и полетел вниз, прямо туда, куда сейчас добежит Элира. Гном выдернул одну ногу из камня, шагнул вбок вместе со своей ношей и поймал кристалл её краем. Кристалл раскололся, и осколки со звоном посыпались по гномьему шлему, как гвозди из перевёрнутого ящика.</p>
+</section>
+<section class="page" data-mood="fight" aria-label="Иллюстрация"><figure class="plate"><img src="img/ch10_ceiling.jpg" alt="Гном держит на плечах кусок потолка, Элира пробегает под ним последней" width="1536" height="1024" loading="lazy"><figcaption>«Стыдно, а ещё гора!»</figcaption></figure></section>
+<section class="page pre" data-mood="fight" data-label="Потолок" aria-label="Потолок">
 <p>Элира проскочила под камнем, под самой рукой гнома, и мокрый рукав её рубахи мазнул его по щеке.</p>
 <p>— Все, — сказал Римуру. — Отпускай.</p>
 <p>Гном выдернул вторую ногу, присел и прыгнул вперёд, и потолок рухнул у него за спиной с таким грохотом, что река внизу плеснула до самой тропы. Когда пыль улеглась, позади стоял завал под самый потолок. Дороги назад больше не было.</p>
@@ -2283,6 +2342,7 @@ h2.chap{font-size:clamp(40px,7vw,64px);color:var(--red)}
 </section>
 </main>
 <button id="mus" type="button" aria-label="Музыка"><span class="ic">♪</span><span class="lb"><b>Музыка</b><i>нажми, чтобы включить</i></span><input type="range" min="0" max="100" value="55" aria-label="Громкость"></button>
+<button id="tocb" type="button" aria-label="Список глав" aria-expanded="false" aria-controls="tocp"><span class="ic">☰</span><span class="lb"><b>Главы</b><i id="tocnow">к началу</i></span></button><div id="tocp" hidden><div class="tp" role="dialog" aria-label="Главы"><div class="hd"><b>Главы</b><button type="button" id="tocx" aria-label="Закрыть">✕</button></div><ol><li><a href="#glava-1" data-n="1"><span class="n">I</span><span class="t">Где мы?</span></a></li><li><a href="#glava-2" data-n="2"><span class="n">II</span><span class="t">Гусь и корона</span></a></li><li><a href="#glava-3" data-n="3"><span class="n">III</span><span class="t">Экзамен для новичков</span></a></li><li><a href="#glava-4" data-n="4"><span class="n">IV</span><span class="t">Первое задание</span></a></li><li><a href="#glava-5" data-n="5"><span class="n">V</span><span class="t">Орк</span></a></li><li><a href="#glava-6" data-n="6"><span class="n">VI</span><span class="t">Белое пятно</span></a></li><li><a href="#glava-7" data-n="7"><span class="n">VII</span><span class="t">Последний бутерброд</span></a></li><li><a href="#glava-8" data-n="8"><span class="n">VIII</span><span class="t">Деревня на ветках</span></a></li><li><a href="#glava-9" data-n="9"><span class="n">IX</span><span class="t">Старое имя</span></a></li><li><a href="#glava-10" data-n="10"><span class="n">X</span><span class="t">Провал</span></a></li></ol><a class="top" href="#top">↑ к началу книги</a></div></div>
 <script>// Саундтрек книги: Epidemic Sound + Kevin MacLeod (incompetech.com, CC BY 4.0); на каждую часть главы два трека по очереди.
 (function(){
 const btn=document.getElementById('mus'), vol=btn.querySelector('input'), lbB=btn.querySelector('b'), lbI=btn.querySelector('i'), ic=btn.querySelector('.ic');
@@ -2336,5 +2396,14 @@ function watch(){const mid=innerHeight*.5;let best=null,bd=1e9;for(const s of se
 addEventListener('scroll',()=>{clearTimeout(watch._t);watch._t=setTimeout(watch,150);},{passive:true}); watch();
 })();
 </script>
+<script>(function(){var b=document.getElementById('tocb'),p=document.getElementById('tocp'),x=document.getElementById('tocx'),now=document.getElementById('tocnow');
+function op(v){p.hidden=!v;b.setAttribute('aria-expanded',v?'true':'false');if(v){var a=p.querySelector('a.cur');if(a)a.scrollIntoView({block:'center'});}}
+b.onclick=function(){op(p.hidden)};x.onclick=function(){op(false)};p.onclick=function(e){if(e.target===p||e.target.closest('a'))op(false)};
+document.addEventListener('keydown',function(e){if(e.key==='Escape')op(false)});
+var hs=[].slice.call(document.querySelectorAll('section[id^="glava-"]')),links=[].slice.call(p.querySelectorAll('a[data-n]'));
+function upd(){var cur=null;for(var i=0;i<hs.length;i++){if(hs[i].getBoundingClientRect().top<innerHeight*0.4)cur=hs[i];}
+var n=cur?cur.id.slice(6):null;links.forEach(function(a){a.classList.toggle('cur',a.dataset.n===n)});
+now.textContent=n?('глава '+links[n-1].querySelector('.n').textContent):'к началу';}
+addEventListener('scroll',upd,{passive:true});upd();})();</script>
 
 </body></html>
