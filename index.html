@@ -2404,6 +2404,21 @@ var hs=[].slice.call(document.querySelectorAll('section[id^="glava-"]')),links=[
 function upd(){var cur=null;for(var i=0;i<hs.length;i++){if(hs[i].getBoundingClientRect().top<innerHeight*0.4)cur=hs[i];}
 var n=cur?cur.id.slice(6):null;links.forEach(function(a){a.classList.toggle('cur',a.dataset.n===n)});
 now.textContent=n?('глава '+links[n-1].querySelector('.n').textContent):'к началу';}
-addEventListener('scroll',upd,{passive:true});upd();})();</script>
+addEventListener('scroll',upd,{passive:true});upd();
+var K='dambaldur-mesto',moved=false,t=null;
+var ps=[],cid=null,cnt={};[].slice.call(document.querySelectorAll('main > section')).forEach(function(s){if(/^glava-/.test(s.id))cid=s.id;if(!cid)return;
+[].slice.call(s.querySelectorAll('p')).forEach(function(q){cnt[cid]=(cnt[cid]||0);ps.push({el:q,id:cid,k:cnt[cid]++})})});
+function at(){if(!ps.length||ps[0].el.getBoundingClientRect().top>0)return null;
+for(var i=0;i<ps.length;i++){var r=ps[i].el.getBoundingClientRect();if(r.bottom>0)return{id:ps[i].id,k:ps[i].k,f:Math.max(0,-r.top)/Math.max(r.height,1)};}return null;}
+function save(){var m=at();try{if(m)localStorage.setItem(K,JSON.stringify(m));else localStorage.removeItem(K);}catch(e){}}
+addEventListener('scroll',function(){clearTimeout(t);t=setTimeout(save,400)},{passive:true});
+addEventListener('pagehide',save);
+function back(){if(moved||location.hash)return;var m=null;try{m=JSON.parse(localStorage.getItem(K)||'null')}catch(e){}
+if(!m||m.k==null)return;var e=null;for(var i=0;i<ps.length;i++){if(ps[i].id===m.id){e=ps[i];if(ps[i].k>=m.k)break;}}
+if(!e)return;var r=e.el.getBoundingClientRect();scrollTo(0,r.top+scrollY+m.f*r.height);upd();}
+if('scrollRestoration' in history)history.scrollRestoration='manual';
+back();addEventListener('load',function(){back();setTimeout(function(){moved=true},300)});
+['wheel','touchstart','keydown'].forEach(function(e){addEventListener(e,function(){moved=true},{passive:true,once:true})});
+})();</script>
 
 </body></html>
