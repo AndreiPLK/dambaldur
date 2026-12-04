@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Cast</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ruslan+Display&family=PT+Serif:ital,wght@0,400;0,700;1,400&family=Neucha&display=swap">
+<style>
+/* Layout: a book spread, the cast of characters: cream paper, a framed portrait and a short text for each hero; sides alternate. One paper look. */
+:root{
+  --paper:#f3ead6; --ink:#2b2117; --dim:#6f5f49; --rule:#cdb995; --lava:#b4501d;
+  --f-title:"Ruslan Display","PT Serif",Georgia,serif; --f-body:"PT Serif",Georgia,serif; --f-hand:"Neucha","PT Serif",Georgia,serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:18px;line-height:1.6}
+.wrap{max-width:900px;margin:0 auto;padding-block:56px 96px;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:56px}
+header{text-align:center;display:flex;flex-direction:column;gap:10px;align-items:center}
+.kick{font-family:var(--f-hand);color:var(--lava);font-size:17px;letter-spacing:.08em}
+h1{font-family:var(--f-title);font-weight:400;font-size:clamp(34px,6vw,58px);margin:0;line-height:1.05}
+.orn{width:120px;height:1px;background:var(--rule);position:relative}
+.orn::after{content:"✦";position:absolute;left:50%;top:-12px;transform:translateX(-50%);background:var(--paper);padding:0 10px;color:var(--lava)}
+.intro{max-width:36em;font-style:italic;color:var(--dim)}
+.hero{display:grid;grid-template-columns:240px 1fr;gap:32px;align-items:center}
+.hero:nth-of-type(even){grid-template-columns:1fr 240px}
+.hero:nth-of-type(even) figure{order:2}
+figure{margin:0;background:#fffaf0;padding:10px;border:1px solid var(--rule);box-shadow:0 8px 24px rgba(70,50,20,.15)}
+figure img{display:block;width:100%;height:auto}
+.txt{display:flex;flex-direction:column;gap:8px;min-width:0}
+h2{font-family:var(--f-title);font-weight:400;font-size:clamp(26px,4vw,36px);margin:0;line-height:1.1}
+.role{font-family:var(--f-hand);font-size:18px;color:var(--lava)}
+.txt p{margin:0}
+.quirk{font-family:var(--f-hand);font-size:17px;color:var(--dim);border-top:1px dashed var(--rule);padding-top:8px}
+.team{text-align:center;font-style:italic;color:var(--dim);max-width:34em;margin:0 auto}
+@media (max-width:640px){.hero,.hero:nth-of-type(even){grid-template-columns:1fr}.hero:nth-of-type(even) figure{order:0}figure{max-width:260px;margin:0 auto}}
+</style>
+</head><body>
+
+
+<div class="wrap">
+<header>
+  <span class="kick">Dambaldur Trampampur · Book One</span>
+  <h1>The Cast</h1>
+  <div class="orn" aria-hidden="true"></div>
+  <figure class="teamshot" style="margin:8px 0 0;max-width:100%"><img src="../../heroes/img/team.jpg" alt="The whole team on a mountain path at sunset"></figure>
+  <p class="intro">Five travellers in a strange world. Not one of them knows who they will become. But every one of them knows exactly who has the sandwiches.</p>
+</header>
+
+<section class="hero">
+  <figure><img src="../../heroes/img/dambaldur.jpg" alt="Dambaldur Trampampur"></figure>
+  <div class="txt">
+    <h2>Dambaldur Trampampur</h2><span class="role">dwarf warrior, can forge</span>
+    <p>His ginger beard is his pride, and his nose is a slightly smaller pride. He grumbles about everything under the sun: bad forging, complicated magic and people who do not like sandwiches. But once you are his friend, he will go through any wall for you. And now and then through a ceiling. Head first.</p>
+    <p class="quirk">A clap, a stamp, and a small wonder happens. He is afraid of one thing only: that the sandwich will run out.</p>
+  </div>
+</section>
+
+<section class="hero">
+  <figure><img src="../../heroes/img/mage.jpg" alt="Rimuru the Mage"></figure>
+  <div class="txt">
+    <h2>Rimuru</h2><span class="role">quiet mage, captain of the team</span>
+    <p>Clever, calm, a man of few words. He smiles when other people joke, and his own jokes are so quiet that not everyone notices them. His magic is strange: he makes things heavy or light, and weaves chains out of inky dark. He dreams that dwarves, elves and everybody else will make friends at last.</p>
+    <p class="quirk">Ink on his fingers, always. In his pocket, a sandwich Dambaldur made him eat.</p>
+  </div>
+</section>
+
+<section class="hero">
+  <figure><img src="../../heroes/img/elira.jpg" alt="Elira"></figure>
+  <div class="txt">
+    <h2>Elira</h2><span class="role">elf archer, tracker</span>
+    <p>She looks young, but now and then she talks like an ancient granny: “At my age…” She always knows which way to go, where to hide and where to shoot from. Once she forgot every one of her old friends, and now she looks after her new ones more than anything in the world.</p>
+    <p class="quirk">A bead in her plait for every friend. In her pocket, a bit of sandwich pinched from Dambaldur.</p>
+  </div>
+</section>
+
+<section class="hero">
+  <figure><img src="../../heroes/img/teona.jpg" alt="Teona"></figure>
+  <div class="txt">
+    <h2>Teona</h2><span class="role">temple sister of the light, the youngest</span>
+    <p>Kind, polite, the best pupil in her temple. She heals with light and brews remedies from herbs. She also has a morning star bigger than she is, with a heart of fire inside. She nearly always misses, and so she has learned to miss on purpose in order to hit.</p>
+    <p class="quirk">Says sorry after every blow. Even to monsters.</p>
+  </div>
+</section>
+
+<section class="hero">
+  <figure><img src="../../heroes/img/orc.jpg" alt="Orc mage"></figure>
+  <div class="txt">
+    <h2>Orc mage</h2><span class="role">a new friend, mage and shaman</span>
+    <p>Huge and calm, he wanders about on his own and talks to stones. His magic is real, only he does not understand half his own spells. He wanted to call up a storm and got a little cloud that rains soup straight into the pot. A splendid cook, and Dambaldur’s rival for ever in the argument over whose sandwich is better.</p>
+    <p class="quirk">Reads his book of spells upside down. It works.</p>
+  </div>
+</section>
+
+<p class="team">Together they are a team. The fifth is off somewhere, making soup.</p>
+</div>
+
+</body></html>

@@ -85,6 +85,11 @@ h2.chap{font-size:clamp(40px,7vw,64px);color:var(--red)}
 #tocp .n{font-family:var(--f-title);color:var(--red);min-width:2.6em}
 #tocp .top{display:block;padding:10px 16px;border-top:1px solid var(--ink);color:var(--red);font-size:16px}
 @media (max-width:600px){#tocb .lb i{display:none}#tocb{padding:6px 12px 6px 8px;top:max(10px,env(safe-area-inset-top,0px));bottom:auto}#tocp{align-items:flex-start}#tocp .tp{margin:56px 0 0}}
+
+#lng{position:fixed;right:max(14px,env(safe-area-inset-right,0px));top:max(10px,env(safe-area-inset-top,0px));z-index:9;display:flex;gap:0;background:var(--page);border:2px solid var(--ink);box-shadow:0 0 0 3px var(--page),0 0 0 4px var(--ink),0 10px 30px rgba(0,0,0,.5);font-family:var(--f-body);font-size:15px}
+#lng a{padding:6px 10px;color:var(--ink);text-decoration:none;letter-spacing:.04em}
+#lng a+a{border-left:1px solid var(--ink)}
+#lng a.cur{background:var(--red);color:var(--page)}
 </style>
 </head><body>
 
@@ -2606,7 +2611,7 @@ h2.chap{font-size:clamp(40px,7vw,64px);color:var(--red)}
 <p>Он встал, осторожно, придерживая шлем, и посмотрел на гномов. Их были сотни, и все ждали.</p>
 <p>— Я не он, — сказал гном. — Честное слово кузнеца. Я Дамбалдур, это правда. И знак мой, я с ним всю жизнь хожу, а что он значит, не помню. Я вашей горы не знал. Я у вас тут первый день. Мне жалко вас огорчать, вы хорошие, и суп у вас хороший, я по запаху слышу. Только ваш король ушёл сто лет назад, а я сто лет назад никуда не уходил. Это был не я.</p>
 <p>В зале стало тихо, и было слышно, как потрескивают фитили в лампах.</p>
-<p>Матушка Брунда медленно накрыла миску полотенцем. Орм опустил корону и стал вдруг совсем старым, и семь его косичек повисли, как мокрые верёвочки. Мальчишка без бороды, который спрашивал про гору, шмыгнул носом на весь зал.</p>
+<p>Матушка Брунда медленно накрыла миску полотенцем. Орм опустил корону и стал вдруг совсем старым, и семь его косичек повисли, как мокрые верёвочки. Мальчишка без бороды, который спрашивал про молот, шмыгнул носом на весь зал.</p>
 <p>Гном не мог на это смотреть. Когда другу было плохо, он всегда знал, что делать: надо было пойти и всё исправить. А тут плохо было сразу целому городу.</p>
 <p>— Так, — сказал он. — Ну-ка, носы не вешать. Сейчас. Сейчас я вам его найду, вашего короля! Из-под земли достану!</p>
 <p>И он вскочил на трон, чтобы его было видно всем, и от волнения напряг ноги.</p>
@@ -2689,11 +2694,11 @@ h2.chap{font-size:clamp(40px,7vw,64px);color:var(--red)}
 <p>Каменная лежанка под шкурой была тёплая. Гном сначала обрадовался, а потом вспомнил, что печки под ней нет. За приоткрытой дверью, в пустом тронном зале, самая дальняя лампа на миг покраснела, подумала и опять стала жёлтой.</p>
 </section>
 <section class="page" data-mood="city" aria-label="Продолжение следует">
-  <div class="frame"><div class="orn" aria-hidden="true">✦</div><p class="small">продолжение следует</p><p class="note">глава одиннадцатая скоро</p><p><a href="#top" style="color:var(--red)">↑ к началу книги</a></p><p class="small" style="margin-top:2em;opacity:.75">Музыка: Epidemic Sound («Crowned Kings», «Vagabond’s Awakening», «Stepping Stones», «Treasure Hunt», «On the Map’s Edge», «Merry on the Moor», «Jig on the Brig», «Castle Festivities») и Kevin MacLeod (incompetech.com), лицензия CC BY 4.0: «Teller of the Tales», «Achaidh Cheide», «Frost Waltz», «Galway», «Midnight Tale», «Thatched Villagers», «Master of the Feast», «Minstrel Guild».</p></div>
+  <div class="frame"><div class="orn" aria-hidden="true">✦</div><p class="small">продолжение следует</p><p class="note">глава тринадцатая скоро</p><p><a href="#top" style="color:var(--red)">↑ к началу книги</a></p><p class="small" style="margin-top:2em;opacity:.75">Музыка: Epidemic Sound («Crowned Kings», «Vagabond’s Awakening», «Stepping Stones», «Treasure Hunt», «On the Map’s Edge», «Merry on the Moor», «Jig on the Brig», «Castle Festivities») и Kevin MacLeod (incompetech.com), лицензия CC BY 4.0: «Teller of the Tales», «Achaidh Cheide», «Frost Waltz», «Galway», «Midnight Tale», «Thatched Villagers», «Master of the Feast», «Minstrel Guild».</p></div>
 </section>
 </main>
 <button id="mus" type="button" aria-label="Музыка"><span class="ic">♪</span><span class="lb"><b>Музыка</b><i>нажми, чтобы включить</i></span><input type="range" min="0" max="100" value="55" aria-label="Громкость"></button>
-<button id="tocb" type="button" aria-label="Список глав" aria-expanded="false" aria-controls="tocp"><span class="ic">☰</span><span class="lb"><b>Главы</b><i id="tocnow">к началу</i></span></button><div id="tocp" hidden><div class="tp" role="dialog" aria-label="Главы"><div class="hd"><b>Главы</b><button type="button" id="tocx" aria-label="Закрыть">✕</button></div><ol><li><a href="#glava-1" data-n="1"><span class="n">I</span><span class="t">Где мы?</span></a></li><li><a href="#glava-2" data-n="2"><span class="n">II</span><span class="t">Гусь и корона</span></a></li><li><a href="#glava-3" data-n="3"><span class="n">III</span><span class="t">Экзамен для новичков</span></a></li><li><a href="#glava-4" data-n="4"><span class="n">IV</span><span class="t">Первое задание</span></a></li><li><a href="#glava-5" data-n="5"><span class="n">V</span><span class="t">Орк</span></a></li><li><a href="#glava-6" data-n="6"><span class="n">VI</span><span class="t">Белое пятно</span></a></li><li><a href="#glava-7" data-n="7"><span class="n">VII</span><span class="t">Последний бутерброд</span></a></li><li><a href="#glava-8" data-n="8"><span class="n">VIII</span><span class="t">Деревня на ветках</span></a></li><li><a href="#glava-9" data-n="9"><span class="n">IX</span><span class="t">Старое имя</span></a></li><li><a href="#glava-10" data-n="10"><span class="n">X</span><span class="t">Провал</span></a></li><li><a href="#glava-11" data-n="11"><span class="n">XI</span><span class="t">Рева</span></a></li><li><a href="#glava-12" data-n="12"><span class="n">XII</span><span class="t">Дамбалдур Великий</span></a></li></ol><a class="top" href="#top">↑ к началу книги</a></div></div>
+<button id="tocb" type="button" aria-label="Список глав" aria-expanded="false" aria-controls="tocp"><span class="ic">☰</span><span class="lb"><b>Главы</b><i id="tocnow">к началу</i></span></button><div id="tocp" hidden><div class="tp" role="dialog" aria-label="Главы"><div class="hd"><b>Главы</b><button type="button" id="tocx" aria-label="Закрыть">✕</button></div><ol><li><a href="#glava-1" data-n="1"><span class="n">I</span><span class="t">Где мы?</span></a></li><li><a href="#glava-2" data-n="2"><span class="n">II</span><span class="t">Гусь и корона</span></a></li><li><a href="#glava-3" data-n="3"><span class="n">III</span><span class="t">Экзамен для новичков</span></a></li><li><a href="#glava-4" data-n="4"><span class="n">IV</span><span class="t">Первое задание</span></a></li><li><a href="#glava-5" data-n="5"><span class="n">V</span><span class="t">Орк</span></a></li><li><a href="#glava-6" data-n="6"><span class="n">VI</span><span class="t">Белое пятно</span></a></li><li><a href="#glava-7" data-n="7"><span class="n">VII</span><span class="t">Последний бутерброд</span></a></li><li><a href="#glava-8" data-n="8"><span class="n">VIII</span><span class="t">Деревня на ветках</span></a></li><li><a href="#glava-9" data-n="9"><span class="n">IX</span><span class="t">Старое имя</span></a></li><li><a href="#glava-10" data-n="10"><span class="n">X</span><span class="t">Провал</span></a></li><li><a href="#glava-11" data-n="11"><span class="n">XI</span><span class="t">Рева</span></a></li><li><a href="#glava-12" data-n="12"><span class="n">XII</span><span class="t">Дамбалдур Великий</span></a></li></ol><a class="top" href="#top">↑ к началу книги</a></div></div><nav id="lng" aria-label="Language"><a data-l="ru" lang="ru" href="./" class="cur">RU</a><a data-l="en" lang="en" href="./en/">EN</a><a data-l="es" lang="es" href="./es/">ES</a></nav>
 <script>// Саундтрек книги: Epidemic Sound + Kevin MacLeod (incompetech.com, CC BY 4.0); на каждую часть главы два трека по очереди.
 (function(){
 const btn=document.getElementById('mus'), vol=btn.querySelector('input'), lbB=btn.querySelector('b'), lbI=btn.querySelector('i'), ic=btn.querySelector('.ic');
@@ -2756,7 +2761,7 @@ function upd(){var cur=null;for(var i=0;i<hs.length;i++){if(hs[i].getBoundingCli
 var n=cur?cur.id.slice(6):null;links.forEach(function(a){a.classList.toggle('cur',a.dataset.n===n)});
 now.textContent=n?('глава '+links[n-1].querySelector('.n').textContent):'к началу';}
 addEventListener('scroll',upd,{passive:true});upd();
-var K='dambaldur-mesto',moved=false,t=null;
+var K0='dambaldur-mesto',LNG='ru',K=K0+(LNG==='ru'?'':'-'+LNG),moved=false,t=null;
 var ps=[],cid=null,cnt={};[].slice.call(document.querySelectorAll('main > section')).forEach(function(s){if(/^glava-/.test(s.id))cid=s.id;if(!cid)return;
 [].slice.call(s.querySelectorAll('p')).forEach(function(q){cnt[cid]=(cnt[cid]||0);ps.push({el:q,id:cid,k:cnt[cid]++})})});
 function at(){if(!ps.length||ps[0].el.getBoundingClientRect().top>0)return null;
@@ -2769,6 +2774,8 @@ if(!m||m.k==null)return;var e=null;for(var i=0;i<ps.length;i++){if(ps[i].id===m.
 if(!e)return;var r=e.el.getBoundingClientRect();scrollTo(0,r.top+scrollY+m.f*r.height);upd();}
 if('scrollRestoration' in history)history.scrollRestoration='manual';
 back();addEventListener('load',function(){back();setTimeout(function(){moved=true},300)});
+[].slice.call(document.querySelectorAll('#lng a')).forEach(function(a){a.onclick=function(){var l=a.dataset.l,m=at();
+try{if(m)localStorage.setItem(K0+(l==='ru'?'':'-'+l),JSON.stringify(m));}catch(e){}};});
 ['wheel','touchstart','keydown'].forEach(function(e){addEventListener(e,function(){moved=true},{passive:true,once:true})});
 })();</script>
 

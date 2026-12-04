@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Los personajes</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ruslan+Display&family=PT+Serif:ital,wght@0,400;0,700;1,400&family=Neucha&display=swap">
+<style>
+/* Layout: doble página de libro, los personajes: papel crema, retrato enmarcado y un texto breve para cada héroe; los lados se alternan. Un solo aspecto de papel. */
+:root{
+  --paper:#f3ead6; --ink:#2b2117; --dim:#6f5f49; --rule:#cdb995; --lava:#b4501d;
+  --f-title:"Ruslan Display","PT Serif",Georgia,serif; --f-body:"PT Serif",Georgia,serif; --f-hand:"Neucha","PT Serif",Georgia,serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:18px;line-height:1.6}
+.wrap{max-width:900px;margin:0 auto;padding-block:56px 96px;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:56px}
+header{text-align:center;display:flex;flex-direction:column;gap:10px;align-items:center}
+.kick{font-family:var(--f-hand);color:var(--lava);font-size:17px;letter-spacing:.08em}
+h1{font-family:var(--f-title);font-weight:400;font-size:clamp(34px,6vw,58px);margin:0;line-height:1.05}
+.orn{width:120px;height:1px;background:var(--rule);position:relative}
+.orn::after{content:"✦";position:absolute;left:50%;top:-12px;transform:translateX(-50%);background:var(--paper);padding:0 10px;color:var(--lava)}
+.intro{max-width:36em;font-style:italic;color:var(--dim)}
+.hero{display:grid;grid-template-columns:240px 1fr;gap:32px;align-items:center}
+.hero:nth-of-type(even){grid-template-columns:1fr 240px}
+.hero:nth-of-type(even) figure{order:2}
+figure{margin:0;background:#fffaf0;padding:10px;border:1px solid var(--rule);box-shadow:0 8px 24px rgba(70,50,20,.15)}
+figure img{display:block;width:100%;height:auto}
+.txt{display:flex;flex-direction:column;gap:8px;min-width:0}
+h2{font-family:var(--f-title);font-weight:400;font-size:clamp(26px,4vw,36px);margin:0;line-height:1.1}
+.role{font-family:var(--f-hand);font-size:18px;color:var(--lava)}
+.txt p{margin:0}
+.quirk{font-family:var(--f-hand);font-size:17px;color:var(--dim);border-top:1px dashed var(--rule);padding-top:8px}
+.team{text-align:center;font-style:italic;color:var(--dim);max-width:34em;margin:0 auto}
+@media (max-width:640px){.hero,.hero:nth-of-type(even){grid-template-columns:1fr}.hero:nth-of-type(even) figure{order:0}figure{max-width:260px;margin:0 auto}}
+</style>
+</head><body>
+
+
+<div class="wrap">
+<header>
+  <span class="kick">Dambaldur Trampampur · libro primero</span>
+  <h1>Los personajes</h1>
+  <div class="orn" aria-hidden="true"></div>
+  <figure class="teamshot" style="margin:8px 0 0;max-width:100%"><img src="../../heroes/img/team.jpg" alt="Todo el equipo en un sendero de montaña al atardecer"></figure>
+  <p class="intro">Cinco viajeros en un mundo ajeno. Ninguno sabe en quién se va a convertir. Eso sí, todos saben muy bien quién lleva los emparedados.</p>
+</header>
+
+<section class="hero">
+  <figure><img src="../../heroes/img/dambaldur.jpg" alt="Dambaldur Trampampur"></figure>
+  <div class="txt">
+    <h2>Dambaldur Trampampur</h2><span class="role">enano guerrero, sabe forjar</span>
+    <p>La barba pelirroja es su orgullo, y la nariz, un orgullo un poco más pequeño. Gruñe por todo: por el hierro mal forjado, por la magia complicada y por los que no quieren a los emparedados. Pero si te hiciste su amigo, por ti atraviesa cualquier pared. Y a veces un techo. Con la cabeza.</p>
+    <p class="quirk">Da una palmada, da un pisotón, y ocurre un pequeño milagro. Solo le teme a una cosa: a que se acabe el emparedado.</p>
+  </div>
+</section>
+
+<section class="hero">
+  <figure><img src="../../heroes/img/mage.jpg" alt="El mago Rimuru"></figure>
+  <div class="txt">
+    <h2>Rimuru</h2><span class="role">mago callado, capitán del equipo</span>
+    <p>Listo, tranquilo, de pocas palabras. Sonríe cuando bromean los demás, y él bromea tan bajito que no todos se dan cuenta. Su magia es rara: vuelve las cosas pesadas o ligeras, y teje cadenas de oscuridad de tinta. Sueña con que los enanos, los elfos y todos los demás se hagan amigos por fin.</p>
+    <p class="quirk">Siempre con los dedos manchados de tinta. En el bolsillo, un emparedado que Dambaldur lo obligó a comerse.</p>
+  </div>
+</section>
+
+<section class="hero">
+  <figure><img src="../../heroes/img/elira.jpg" alt="Elira"></figure>
+  <div class="txt">
+    <h2>Elira</h2><span class="role">elfa arquera, rastreadora</span>
+    <p>Parece joven, pero a veces habla como una abuela antiquísima: «A mis años…». Siempre sabe por dónde ir, dónde esconderse y desde dónde disparar. Una vez olvidó a todos sus viejos amigos, y ahora cuida a los nuevos más que a nada en el mundo.</p>
+    <p class="quirk">En la trenza, una cuenta por cada amigo. En el bolsillo, un trocito de emparedado que le quitó a Dambaldur.</p>
+  </div>
+</section>
+
+<section class="hero">
+  <figure><img src="../../heroes/img/teona.jpg" alt="Teona"></figure>
+  <div class="txt">
+    <h2>Teona</h2><span class="role">hermana del templo de la luz, la más joven</span>
+    <p>Buena, educada, la mejor alumna de su templo. Cura con luz y prepara remedios de hierbas. Y además tiene un mangual más grande que ella, con un corazón de fuego dentro. Casi siempre falla, y por eso aprendió a fallar a propósito para acertar.</p>
+    <p class="quirk">Pide perdón después de cada golpe. Hasta a los monstruos.</p>
+  </div>
+</section>
+
+<section class="hero">
+  <figure><img src="../../heroes/img/orc.jpg" alt="Orco mago"></figure>
+  <div class="txt">
+    <h2>Orco mago</h2><span class="role">un nuevo amigo, mago y chamán</span>
+    <p>Enorme y tranquilo, anda por su cuenta y habla con las piedras. Su magia es de verdad, solo que la mitad de sus hechizos no los entiende ni él. Quiso llamar a una tormenta y le salió una nubecita que llueve sopa directo en el caldero. Cocinero excelente y rival eterno de Dambaldur en la discusión de quién hace el mejor emparedado.</p>
+    <p class="quirk">Lee su libro de hechizos del revés. Funciona.</p>
+  </div>
+</section>
+
+<p class="team">Juntos son un equipo. El quinto, por ahora, anda en algún lado haciendo sopa.</p>
+</div>
+
+</body></html>
